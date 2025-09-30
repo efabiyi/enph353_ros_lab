@@ -152,6 +152,9 @@ include_directories(
 ## Install ##
 #############
 
+#catkin_install_python(PROGRAMS scripts/move_robot.py
+#	DESTINATION $
+
 # all install targets should use catkin DESTINATION variables
 # See http://ros.org/doc/api/catkin/html/adv_user_guide/variables.html
 
@@ -195,3 +198,6 @@ include_directories(
 
 ## Add folders to be run by python nosetests
 # catkin_add_nosetests(test)
+
+
+ 
